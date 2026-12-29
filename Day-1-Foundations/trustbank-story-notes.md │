@@ -1,0 +1,60 @@
+# TrustBank – Business Story
+
+## 1. Introduction
+TrustBank is a South Indian bank founded in Chennai in 1998. It has 12 branches.
+
+Earlier, the bank used Excel reports shared through email. This caused mismatches and difficulties in managing large amounts of information.
+
+In mid-2024, TrustBank moved to MySQL.
+
+## 2. Six Main Tables
+
+1. branches – Stores bank branch details.
+2. customers – Stores customer details.
+3. accounts – Stores bank account details.
+4. transactions – Stores deposits, withdrawals and other money movements.
+5. loans – Stores loan details.
+6. cards – Stores debit and credit card details.
+
+## 3. Priya's Banking Journey
+
+Priya visits the Jayanagar branch.
+
+- Branch information is stored in branches.
+- Customer information is stored in customers.
+- Savings and FD details are stored in accounts.
+- Deposits and withdrawals are stored in transactions.
+- Personal loan information is stored in loans.
+- Debit and credit card information is stored in cards.
+
+## 4. Table Relationships
+
+- One branch can have many accounts.
+- One branch can have many loans.
+- One customer can have many accounts.
+- One customer can have many loans.
+- One customer can have many cards.
+- One account can have many transactions.
+- One account can be connected to cards.
+
+## 5. Normalisation
+Normalisation organises information into separate related tables and reduces unnecessary repeated data.
+
+For example, customer details are stored in the customers table instead of repeating them in every transaction.
+
+## 6. Data Quality Problems
+- Old or inconsistent channel codes.
+- Different spellings of city names.
+- Duplicate PAN numbers.
+- Incorrect NPA classifications.
+- Zero or negative transaction amounts.
+- Future transaction dates.
+
+## 7. Stakeholder Questions
+- CFO: How much money does the bank hold? What is its CASA ratio?
+- CRO: Which branch has poor loan quality or high NPA levels?
+- Head of Retail: How many dormant accounts exist?
+- CEO: How many customers use UPI?
+
+## Conclusion
+TrustBank uses MySQL to manage related banking information and support business decisions.
